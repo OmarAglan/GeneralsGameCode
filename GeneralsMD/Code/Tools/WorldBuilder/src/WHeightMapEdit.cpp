@@ -2006,17 +2006,6 @@ void WorldHeightMapEdit::addObject(MapObject *pMapObj)
 	MapObject::TheMapObjectListPtr = newObj;
 }
 
-void WorldHeightMapEdit::removeFirstObject()
-{
-	MapObject *firstObj = MapObject::TheMapObjectListPtr;
-	if (!firstObj) {
-		return;
-	}
-	MapObject::TheMapObjectListPtr = firstObj->getNext();
-	firstObj->setNextMap(nullptr); // so we don't delete the whole list.
-	deleteInstance(firstObj);
-}
-
 //=============================================================================
 // W3DRoadBuffer::selectDuplicates
 //=============================================================================

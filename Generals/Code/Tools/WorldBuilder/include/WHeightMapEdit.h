@@ -127,7 +127,6 @@ public: // Editing methods.
 	static Int getTexClassIsBlendEdge(int ndx) {return m_globalTextureClasses[ndx].isBlendEdgeTile;}
 
 	void addObject(MapObject *pMapObj);  ///< Adds a map object to the front of the list.
-	void removeFirstObject();	 ///< Removes the first map object from the list.
 
 	Bool isTexClassUsed(Int textureClass);
 	Int getFirstTile(Int textureClass);
